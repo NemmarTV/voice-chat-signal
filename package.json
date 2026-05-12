@@ -1,0 +1,16 @@
+{
+  "name": "voice-chat-signaling-server",
+  "version": "1.0.0",
+  "description": "WebSocket signaling server for Voice Chat Electron app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.17.0"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
